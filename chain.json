@@ -1,5 +1,5 @@
 {
- "entries": 16,
+ "entries": 32,
  "intact": true,
  "brokenAt": null,
  "chain": [
@@ -146,6 +146,150 @@
    "series": 161,
    "points": 47101,
    "link": "c0d0ae143c2180458f09e28cc0b3c4e557b9bb1f4b31fdf3d9347d39a3b7b609"
+  },
+  {
+   "n": 17,
+   "at": "2026-11-25T04:30:30.405Z",
+   "hash": "96dce41c552f4e2c37ecdb61d7969dfffac785132f9a82a06805aef88e162c8e",
+   "prev": "c0d0ae143c2180458f09e28cc0b3c4e557b9bb1f4b31fdf3d9347d39a3b7b609",
+   "series": 161,
+   "points": 47290,
+   "link": "c4617a6047d54060853c52d815ba647b43d3cec2caa991915d51e7cc47f848b7"
+  },
+  {
+   "n": 18,
+   "at": "2026-11-26T06:00:18.799Z",
+   "hash": "f9f94b8046008a939b81df1833f463941a87a6135d266d01a8d222717df5b214",
+   "prev": "c4617a6047d54060853c52d815ba647b43d3cec2caa991915d51e7cc47f848b7",
+   "series": 161,
+   "points": 47445,
+   "link": "2a8fd24dacdfd88cc7e68a2213eff661da9b14f036fa9956802f288c2fd3e61a"
+  },
+  {
+   "n": 19,
+   "at": "2026-11-27T06:30:26.172Z",
+   "hash": "95efecac1a0741e4eae3b19095fa646672e4b40baac0b9fe66dc1c97a30859c8",
+   "prev": "2a8fd24dacdfd88cc7e68a2213eff661da9b14f036fa9956802f288c2fd3e61a",
+   "series": 161,
+   "points": 47459,
+   "link": "25444b433de1e9103f9ccaaa7b6e340e13cd2167fe0c0405b4a6623f33124d6d"
+  },
+  {
+   "n": 20,
+   "at": "2026-11-28T08:30:27.735Z",
+   "hash": "ce5e11764a77c3bb767e7dc42849247c340fb4879c9f3f17a935f68b6d5a7a05",
+   "prev": "25444b433de1e9103f9ccaaa7b6e340e13cd2167fe0c0405b4a6623f33124d6d",
+   "series": 161,
+   "points": 47592,
+   "link": "262da218f5c4fcc8704220eb13b8751912c78cc3184d99d1cd1c0bcced374ece"
+  },
+  {
+   "n": 21,
+   "at": "2026-11-29T10:00:26.161Z",
+   "hash": "c1799fac3be574ec5be51282007f01b6d1527199896a47e53698372350528d90",
+   "prev": "262da218f5c4fcc8704220eb13b8751912c78cc3184d99d1cd1c0bcced374ece",
+   "series": 161,
+   "points": 47598,
+   "link": "2ae912fe45c33e72bc694aa895759a39391d256dfca54bc92253ad1942cdf2c7"
+  },
+  {
+   "n": 22,
+   "at": "2026-11-30T11:00:30.561Z",
+   "hash": "fd25469a9a0adb50ab64d5a84bb3c907209f1d0516c961f4e071b5ae0779f34e",
+   "prev": "2ae912fe45c33e72bc694aa895759a39391d256dfca54bc92253ad1942cdf2c7",
+   "series": 161,
+   "points": 47703,
+   "link": "246af8448e1e1b30257049dfed34c8b7b103feb232ae2e4605e18ff57013f51e"
+  },
+  {
+   "n": 23,
+   "at": "2026-12-01T12:05:05.421Z",
+   "hash": "24165fa58bf217cb8cf29109ecd7ea374a49a5ea1c0d98200862e5d9138a2f9c",
+   "prev": "246af8448e1e1b30257049dfed34c8b7b103feb232ae2e4605e18ff57013f51e",
+   "series": 161,
+   "points": 47819,
+   "link": "f47ca00fb0d5357ac978c272499251ec1ca0d3021da7764826ce5a033177e6b2"
+  },
+  {
+   "n": 24,
+   "at": "2026-12-02T12:30:21.524Z",
+   "hash": "d58df1f37c30e40eefeffb903415b2ad1c1b6eb04a76f4633d8de51fd14b299b",
+   "prev": "f47ca00fb0d5357ac978c272499251ec1ca0d3021da7764826ce5a033177e6b2",
+   "series": 161,
+   "points": 47926,
+   "link": "e2cf0482ac40ad35a88425b06ee6e8a94ccc41b845081c159c6260cd824b773a"
+  },
+  {
+   "n": 25,
+   "at": "2026-12-03T13:30:55.011Z",
+   "hash": "5ab410ed889c1771c44a2456737be35a7e508e0638d262ea0243dc1554f69069",
+   "prev": "e2cf0482ac40ad35a88425b06ee6e8a94ccc41b845081c159c6260cd824b773a",
+   "series": 161,
+   "points": 48039,
+   "link": "2e54a3056a612b8f3840c390c3f243eb71c1806fe9f9398530050a817191e9b0"
+  },
+  {
+   "n": 26,
+   "at": "2026-12-04T14:30:11.712Z",
+   "hash": "3a0a36973a6b5bc82a91c0fc13bee883f9ec0d774525944335551e10e9505cf0",
+   "prev": "2e54a3056a612b8f3840c390c3f243eb71c1806fe9f9398530050a817191e9b0",
+   "series": 161,
+   "points": 48162,
+   "link": "f682b59f3a848fb687e5ba76c6a6e3dfe19aab5b3fbe860e56c38ae2b889aa10"
+  },
+  {
+   "n": 27,
+   "at": "2026-12-05T15:30:12.891Z",
+   "hash": "edf05ae9f73a31b2acf839f46d58f5422cc1239e6f0b2ef5823671667cb1e8ed",
+   "prev": "f682b59f3a848fb687e5ba76c6a6e3dfe19aab5b3fbe860e56c38ae2b889aa10",
+   "series": 161,
+   "points": 48175,
+   "link": "2e401768ae542335990d315c6ab771861c8fcdf29934aae92a4d191c8eec3aa8"
+  },
+  {
+   "n": 28,
+   "at": "2026-12-06T16:30:35.168Z",
+   "hash": "09c17a5b82050954f4096695ac78cd254456c86268e777a6b25258ab9762f758",
+   "prev": "2e401768ae542335990d315c6ab771861c8fcdf29934aae92a4d191c8eec3aa8",
+   "series": 161,
+   "points": 48190,
+   "link": "d86d90289762fdd33876fb9a821ae15a7df1adbc1a44971385fe889f1d8191d6"
+  },
+  {
+   "n": 29,
+   "at": "2026-12-07T18:30:27.273Z",
+   "hash": "2e5bf84b1e9175259fd4f09f503ee3f31ed3ed4871a5c7b7addfd97e8aa18784",
+   "prev": "d86d90289762fdd33876fb9a821ae15a7df1adbc1a44971385fe889f1d8191d6",
+   "series": 161,
+   "points": 48301,
+   "link": "46e38b7a39c4708b34d5c1fd6ad0e99f2fb1d963c686c9b9210f5a168834f829"
+  },
+  {
+   "n": 30,
+   "at": "2026-12-08T19:31:29.730Z",
+   "hash": "248ee999dbe0c71cf6372aaf06121c3853b448bc70fcc8f4b2d9a0e95818f246",
+   "prev": "46e38b7a39c4708b34d5c1fd6ad0e99f2fb1d963c686c9b9210f5a168834f829",
+   "series": 167,
+   "points": 48431,
+   "link": "98378f02367e2d1e46a4e0bd57fa60e1803e14ce7e08d0840fba0e3129b11bd2"
+  },
+  {
+   "n": 31,
+   "at": "2026-12-09T20:30:20.531Z",
+   "hash": "03283dba1ca4ecc88643fac94d42de3f4951f076fedd9edf955f7c59d14351d3",
+   "prev": "98378f02367e2d1e46a4e0bd57fa60e1803e14ce7e08d0840fba0e3129b11bd2",
+   "series": 169,
+   "points": 48546,
+   "link": "04a4db81819bc0c403fd176d55ab3819dcbaf2627065e4c1e371bd2c507a2da4"
+  },
+  {
+   "n": 32,
+   "at": "2026-12-10T21:30:40.792Z",
+   "hash": "b045be07d65585319cbb4fd93cfc3846fb8234704d1dad4595d12dcae39397d5",
+   "prev": "04a4db81819bc0c403fd176d55ab3819dcbaf2627065e4c1e371bd2c507a2da4",
+   "series": 169,
+   "points": 48664,
+   "link": "143b1f7962ddfeae1ccf3b681de9a8ed0e284607e35906eb0adc5db8d1aedb62"
   }
  ]
 }
