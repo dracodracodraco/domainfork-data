@@ -1,5 +1,5 @@
 {
- "entries": 37,
+ "entries": 39,
  "intact": true,
  "brokenAt": null,
  "chain": [
@@ -335,6 +335,24 @@
    "series": 174,
    "points": 49044,
    "link": "fb08bf3f55d2e15f8a6d4cfb235fac61700ab1b35f8801d26ed4611f8aaa6693"
+  },
+  {
+   "n": 38,
+   "at": "2026-12-17T03:30:14.690Z",
+   "hash": "7e23a8c889ba41adbe6961aca1429dfbaa147ca9020c77e645aceba22a5a95b4",
+   "prev": "fb08bf3f55d2e15f8a6d4cfb235fac61700ab1b35f8801d26ed4611f8aaa6693",
+   "series": 176,
+   "points": 49163,
+   "link": "1f7e0f1e9c1c65724a58815e9175ab888e39cacf119ad803d6df43ed218b3acb"
+  },
+  {
+   "n": 39,
+   "at": "2026-12-18T05:00:09.129Z",
+   "hash": "2038e09b4c49373d1cf7f8b95cb84bfaa4f6377ca8f289e142a3008124dc1ff0",
+   "prev": "1f7e0f1e9c1c65724a58815e9175ab888e39cacf119ad803d6df43ed218b3acb",
+   "series": 176,
+   "points": 49264,
+   "link": "12ee47e4910cce759468df8f66b08d1f2f762e4751aba4a8f93a9a46b1556c2d"
   }
  ]
 }
